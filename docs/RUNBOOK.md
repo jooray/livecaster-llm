@@ -170,7 +170,7 @@ Knobs worth touching, in order of usefulness:
 - `llm.tick_model`: `deepseek-v4-flash-0731` is half the price of the `-fast` default but takes
   ~38 s per tick instead of ~9 s. Only worth it if you tick rarely.
 - `llm.final_model`: `claude-sonnet-5` (through Venice) writes the show notes. `claude-opus-5`
-  costs twice as much for one call a session; `deepseek-v4-flash-0731` is nearly free and
+  costs twice as much for one call a session; `deepseek-v4-1-flash-1214` is nearly free and
   noticeably plainer. `anthropic:claude-sonnet-5` bills Anthropic directly instead.
 - `llm.reasoning_effort_tick`: leave it at `none`. On DeepSeek V4 Flash, `low` spends the whole
   token budget on reasoning and returns an empty answer.

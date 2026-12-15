@@ -22,6 +22,7 @@ class Price:
 PRICING: dict[str, Price] = {
     "deepseek-v4-flash-0731": Price(0.175, 0.035, 0.35),
     "deepseek-v4-flash-0731-fast": Price(0.35, 0.0875, 0.70),
+    "deepseek-v4-1-flash-1214": Price(0.15, 0.0075, 0.60),
     "deepseek-v4-pro-0813": Price(1.65, 0.165, 4.95),
     "e2ee-deepseek-v4-flash": Price(0.21, 0.042, 0.42),
     # Claude through Venice — Venice's own rates, not Anthropic's list prices.

@@ -68,7 +68,7 @@ Every setting can be overridden per run without touching the config file:
 
 ```bash
 uv run livecaster run outlines/episode.md --set llm.tick_interval_s=15 --set stt.language=sk
-LIVECASTER_LLM__TICK_MODEL=deepseek-v4-flash-0731 uv run livecaster run outlines/episode.md
+LIVECASTER_LLM__TICK_MODEL=deepseek-v4-1-flash-1214 uv run livecaster run outlines/episode.md
 ```
 
 Precedence: defaults, then `livecaster.toml` (working directory, then `~/.config/livecaster/`),

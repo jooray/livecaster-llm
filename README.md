@@ -305,8 +305,8 @@ up on `claude-sonnet-5-5`, where latency does not matter and the writing does. `
 D17) has the measurements. To trade quality back for cost:
 
 ```bash
-uv run livecaster run outlines/osnova.md --set llm.tick_model=deepseek-v4-flash-0731 \
-    --set llm.final_model=deepseek-v4-flash-0731
+uv run livecaster run outlines/osnova.md --set llm.tick_model=deepseek-v4-1-flash-1214 \
+    --set llm.final_model=deepseek-v4-1-flash-1214
 ```
 
 ## Models and providers
